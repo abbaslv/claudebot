@@ -1,0 +1,17 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+.DS_Store
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.env
+PLAN.md
+*.sqlite3*
+workdir/
+workdir_spike*/
+ANALYSIS.md
